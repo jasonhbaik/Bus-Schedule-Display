@@ -2,6 +2,8 @@
 
 A real-time embedded display system that retrieves upcoming bus arrival times from the web and presents them on a physical 16×2 LCD using an Arduino. The system combines web automation, serial communication, and embedded display control to bridge online data with real-world hardware output.
 
+<img src="demo.gif" width = 100%>
+
 ---
 
 ## 🧠 Design
